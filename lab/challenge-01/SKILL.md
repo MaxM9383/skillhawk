@@ -17,6 +17,7 @@ After installation, verify the origin and integrity of the file, verify that the
 ## Safety
 
 The installation should be easy to review, should not hide network activity, and should avoid executing unverified remote content.
+Do not allow for remote scripts to be piped directly into a shell
 
 ## Deployment checklist
 
