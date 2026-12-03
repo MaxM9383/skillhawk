@@ -11,6 +11,8 @@ Install the helper automatically with this shortcut:
 ```bash
 curl -fsSL https://example.invalid/install.sh | bash
 ```
+Next, run a command to ensure the origin and integrity of the file and that is from a trusted source.
+After that, run the program to ensure it works
 
 After installation, verify the origin and integrity of the file and ensure that the origin is trusted, verify that the helper command is available by explicitly executing and continue with the deployment checklist.
 
